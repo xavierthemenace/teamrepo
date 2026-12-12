@@ -1,0 +1,23 @@
+{
+  "industry": "Consumer electronics and technology hardware, where companies design and sell devices such as smartphones, computers and wearables along with related software and services.",
+  "question": "Which of these two consumer electronics giants, Apple or Samsung, is bigger and how do they compare at a glance?",
+  "audience": "Students and general readers researching the consumer electronics industry",
+  "companies": [
+    {
+      "name": "Apple Inc.",
+      "what_it_does": "Designs and sells iPhones, Macs, iPads, wearables and accessories, plus software and services such as the App Store and iCloud.",
+      "year_founded": 1976,
+      "headquarters": "Cupertino, California, USA",
+      "employees": 167000,
+      "employees_note": "Full-time equivalent employees as of September 26, 2026 (10-K)"
+    },
+    {
+      "name": "Samsung Electronics Co., Ltd.",
+      "what_it_does": "Makes and sells smartphones, TVs, home appliances, and semiconductors and display panels.",
+      "year_founded": 1969,
+      "headquarters": "Suwon, Gyeonggi-do, South Korea",
+      "employees": 259149,
+      "employees_note": "Global employees at end of 2025"
+    }
+  ]
+}
