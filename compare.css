@@ -1,0 +1,131 @@
+body{ 
+  background-color: black;
+  
+}
+h1{
+  margin-top: 10%;
+  text-align:center;
+  color:White; 
+}
+
+.container1 {
+  display: flex;       
+  gap: 30px;
+  color:black;
+}
+.box1{
+  flex: 1;            
+  background:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box11{
+  flex: 1;            
+  background:blue;
+  color:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box1:hover{
+transform:translateY(-10px);
+}
+.box11:hover{
+transform:translateY(-10px);
+}
+
+
+.container2 {
+  display: flex;       
+  gap: 30px;
+  color:black;
+}
+.box2{
+  margin-top:5%;
+  flex: 1;            
+  background:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box22{
+  margin-top:5%;
+  flex: 1;            
+  background:blue;
+  color:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box2:hover{
+transform:translateY(-10px);
+}
+.box22:hover{
+transform:translateY(-10px);
+}
+
+
+
+
+.container3 {
+  display: flex;       
+  gap: 30px;
+  color:black;
+}
+.box3{
+  margin-top: 5%;
+  flex: 1;            
+  background:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box33{
+  margin-top: 5%;
+  flex: 1;            
+  background:blue;
+  color:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box3:hover{
+transform:translateY(-10px);
+}
+.box33:hover{
+transform:translateY(-10px);
+}
+
+
+.container4 {
+  display: flex;       
+  gap: 30px;
+  color:black;
+}
+.box4{
+  margin-top: 5%;
+  flex: 1;            
+  background:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box44{
+  margin-top: 5%;
+  flex: 1;            
+  background:blue;
+  color:white;
+  border-radius:8px;
+  padding: 10px;
+  transition:all .25s ease;
+}
+.box4:hover{
+transform:translateY(-10px);
+}
+.box44:hover{
+transform:translateY(-10px);
+}
+
+
+
